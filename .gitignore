@@ -1,0 +1,24 @@
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos temporales e IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Archivos temporales de SQLite
+*.db-journal
+
+# Credenciales o llaves
+*.pem
+*.key
+.env
